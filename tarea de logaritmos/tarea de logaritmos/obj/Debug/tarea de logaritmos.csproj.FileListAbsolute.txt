@@ -1,0 +1,7 @@
+C:\Users\SUTRALAP\Desktop\fundamento de algoritmo\tarea de logaritmos\tarea de logaritmos\bin\Debug\tarea de logaritmos.exe.config
+C:\Users\SUTRALAP\Desktop\fundamento de algoritmo\tarea de logaritmos\tarea de logaritmos\bin\Debug\tarea de logaritmos.exe
+C:\Users\SUTRALAP\Desktop\fundamento de algoritmo\tarea de logaritmos\tarea de logaritmos\bin\Debug\tarea de logaritmos.pdb
+C:\Users\SUTRALAP\Desktop\fundamento de algoritmo\tarea de logaritmos\tarea de logaritmos\obj\Debug\tarea de logaritmos.csproj.AssemblyReference.cache
+C:\Users\SUTRALAP\Desktop\fundamento de algoritmo\tarea de logaritmos\tarea de logaritmos\obj\Debug\tarea de logaritmos.csproj.CoreCompileInputs.cache
+C:\Users\SUTRALAP\Desktop\fundamento de algoritmo\tarea de logaritmos\tarea de logaritmos\obj\Debug\tarea de logaritmos.exe
+C:\Users\SUTRALAP\Desktop\fundamento de algoritmo\tarea de logaritmos\tarea de logaritmos\obj\Debug\tarea de logaritmos.pdb

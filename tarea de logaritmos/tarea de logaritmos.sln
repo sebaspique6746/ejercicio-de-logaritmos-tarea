@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tarea de logaritmos", "tarea de logaritmos\tarea de logaritmos.csproj", "{071FA55F-AB31-4EA0-B383-C6977CB365C4}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "ejercicio 1 y 2", "ejercicio 1 y 2\ejercicio 1 y 2.pyproj", "{5A1D3B78-9A40-4078-B14D-5B7757F271A3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{071FA55F-AB31-4EA0-B383-C6977CB365C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{071FA55F-AB31-4EA0-B383-C6977CB365C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{071FA55F-AB31-4EA0-B383-C6977CB365C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{071FA55F-AB31-4EA0-B383-C6977CB365C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A1D3B78-9A40-4078-B14D-5B7757F271A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A1D3B78-9A40-4078-B14D-5B7757F271A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BDF2D238-ECD9-4F5F-B505-F44AB2AB805D}
+	EndGlobalSection
+EndGlobal
